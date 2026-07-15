@@ -4,7 +4,7 @@ using namespace std;
 int main()
 {
 
-cout<<"Version 4"<<endl;
+cout<<"Day3"<<endl;
 return 0;
 
 }
