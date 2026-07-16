@@ -4,7 +4,7 @@ using namespace std;
 int main()
 {
 
-cout<<"Day3"<<endl;
+cout<<"这里是Master"<<endl;
 return 0;
 
 }
